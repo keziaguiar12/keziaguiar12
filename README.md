@@ -1,42 +1,23 @@
-# 👋 Olá, eu sou a Kezia Aguiar
+# Olá, eu sou a Kezia 👋
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** na **Cesar School**, apaixonada por **tecnologia e desenvolvimento de software**. Estou sempre aprendendo novas linguagens, ferramentas e boas práticas para construir projetos funcionais e bem organizados.
+Estudante de Análise e Desenvolvimento de Sistemas na CESAR School e estagiária de sistemas na área hospitalar. Tenho interesse em dados, nuvem e Inteligência Artificial, e gosto de construir soluções que melhoram processos e apoiam decisões.
 
----
+## Em foco agora
+- SQL e PL/SQL em Oracle
+- Serverless e mensageria com AWS Lambda e SAM
+- Python e Power BI para análise de dados
 
-## 💻 Sobre mim
+## Tecnologias
+Python · SQL (Oracle, PL/SQL) · JavaScript · Node.js · React · Vite · HTML/CSS · Power BI · AWS Lambda · CloudFormation · Docker · Git
 
-- Estudante de **Análise e Desenvolvimento de Sistemas**  
-- Interessada em **programação, desenvolvimento web e lógica de software**  
-- Gosto de criar soluções práticas e aprender novas tecnologias  
-- Busco evoluir meus conhecimentos em **controle de versão, desenvolvimento web e projetos completos**
+## Projetos em equipe
+- [Código Vermelho](https://github.com/Yasmink-godinho/codigo-vermelho): sistema de logística de hemocomponentes (React, Java e Spring Boot). Fui responsável por redes e infraestrutura de comunicação: documentação da API REST, diagrama de arquitetura e observabilidade com Prometheus, Grafana, Loki e Tempo, em Docker Compose, em uma VM no Azure.
+- [Cafeteria Grão Expresso](https://github.com/MiguelLussac/Cafeteria-Grao-Expresso): sistema de pedidos com API Flask, front em React e assistente de IA. Coordenei o Squad 50 e desenvolvi produtos, pagamento, pedidos, monitor público e testes, além da documentação (incluindo o uso de IA e os prompts).
+- [guia-transporte-serverless](https://github.com/keziaguiar12/guia-transporte-serverless): atividades individuais de serverless (AWS SAM) e mensageria (ElasticMQ) do Rota Vital.
 
----
+## Formação e residência
+- Tecnólogo em Análise de Sistemas de Computação, CESAR School (2025 a 2027)
+- Residência Tecnológica, Porto Digital (Capgemini e Avanade)
 
-## 🛠️ Habilidades
-
-- **Linguagens:** Python, C, HTML, CSS, JavaScript  
-- **Ferramentas / Frameworks:** Git, GitHub, VS Code  
-- **Conceitos:** Controle de versão, lógica de programação, boas práticas de desenvolvimento, testes  
-
----
-
-## 📊 GitHub Stats
-
-![Kezia Aguiar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=keziaguiar12&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=keziaguiar12&layout=compact&theme=radical)  
-
----
-
-## 🌟 Badges
-
-![GitHub followers](https://img.shields.io/github/followers/keziaguiar12?label=Seguidores&style=social)  
-![GitHub issues](https://img.shields.io/github/issues/keziaguiar12?style=flat-square)  
-![GitHub stars](https://img.shields.io/github/stars/keziaguiar12?style=flat-square)  
-
----
-
-## 📫 Contato
-
-- [LinkedIn](https://www.linkedin.com/in/kezia-albuquerque-450522264/)  
-- [E-mail](albuquerquekeziaa@gmail.com)
+## Contato
+[LinkedIn](https://www.linkedin.com/in/keziaalbuquerque-450522264)

@@ -2,7 +2,7 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=FF6FAE&height=200&section=header&text=Kezia%20Albuquerque&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Nuvem%20%C2%B7%20Infraestrutura%20%C2%B7%20Desenvolvimento&descSize=18&descColor=FFFFFF&descAlignY=60)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=3E8E3A&center=true&vCenter=true&width=520&lines=Estudante+de+ADS+na+CESAR+School+%F0%9F%A7%9A%E2%80%8D%E2%99%80%EF%B8%8F;Estagi%C3%A1ria+de+sistemas+na+%C3%A1rea+hospitalar+%F0%9F%8C%BF;Aprendendo+nuvem%2C+Docker+e+observabilidade+%E2%98%81%EF%B8%8F;Sempre+construindo+algo+novo+%E2%9C%A8)](https://github.com/keziaguiar12)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=6BCB77&center=true&vCenter=true&width=520&lines=Estudante+de+ADS+na+CESAR+School+%F0%9F%A7%9A%E2%80%8D%E2%99%80%EF%B8%8F;Estagi%C3%A1ria+de+sistemas+na+%C3%A1rea+hospitalar+%F0%9F%8C%BF;Aprendendo+nuvem%2C+Docker+e+observabilidade+%E2%98%81%EF%B8%8F;Sempre+construindo+algo+novo+%E2%9C%A8)](https://github.com/keziaguiar12)
 
 ![CESAR School](https://img.shields.io/badge/CESAR_School-ADS-FF6FAE?style=for-the-badge&labelColor=5DAA4D)
 ![Porto Digital](https://img.shields.io/badge/Porto_Digital-Resid%C3%AAncia_Tecnol%C3%B3gica-5DAA4D?style=for-the-badge&labelColor=FF6FAE)
@@ -24,7 +24,7 @@ Oi! Eu sou a Kezia 👋 Estudo Análise e Desenvolvimento de Sistemas na CESAR S
 ## 🍄 Minhas tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,nodejs,react,flask,docker,aws,prometheus,grafana,git,github&theme=light" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=py,js,nodejs,react,flask,docker,aws,prometheus,grafana,git,github&theme=dark" alt="Tecnologias" />
 </p>
 
 <p align="center">
@@ -79,11 +79,11 @@ timeline
 ## 🌸 Meus números
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=keziaguiar12&background=F3FBEF&border=5DAA4D&ring=FF6FAE&fire=FF6FAE&currStreakNum=2F5D2A&currStreakLabel=E0508F&sideNums=2F5D2A&sideLabels=3E8E3A&dates=6B8F66" alt="Dias seguidos de commit" />
+  <img src="https://streak-stats.demolab.com?user=keziaguiar12&background=161B22&border=5DAA4D&ring=FF6FAE&fire=FF6FAE&currStreakNum=F0F6FC&currStreakLabel=FF8DC3&sideNums=F0F6FC&sideLabels=7BD88F&dates=8B949E" alt="Dias seguidos de commit" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=keziaguiar12&layout=compact&title_color=E0508F&text_color=2F5D2A&bg_color=F3FBEF&border_color=5DAA4D" alt="Linguagens mais usadas" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=keziaguiar12&layout=compact&title_color=FF8DC3&text_color=C9D1D9&bg_color=161B22&border_color=5DAA4D" alt="Linguagens mais usadas" />
 </p>
 
 ## 💌 Vamos conversar?

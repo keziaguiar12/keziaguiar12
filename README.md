@@ -92,6 +92,7 @@ Função serverless em Python que gera o guia de transporte do Rota Vital, mais 
 ## 🍃 Minha jornada
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'cScale0':'#9B7BE8','cScale1':'#5DAA4D','cScale2':'#9B7BE8','cScaleLabel0':'#FFFFFF','cScaleLabel1':'#FFFFFF','cScaleLabel2':'#FFFFFF','primaryColor':'#9B7BE8','primaryTextColor':'#FFFFFF','lineColor':'#7BD88F','textColor':'#C9D1D9'}}}%%
 timeline
     title Caminho até aqui
     2025 : Início de ADS na CESAR School : KickOff do Porto Digital com o projeto Avance

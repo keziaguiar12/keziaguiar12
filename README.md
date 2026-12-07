@@ -13,7 +13,7 @@
 
 ## 🧚‍♀️ Sobre mim
 
-Oi! Eu sou a Kezia 👋 Estudo Análise e Desenvolvimento de Sistemas na CESAR School e estagio com sistemas na área hospitalar. Gosto de entender como os sistemas funcionam por dentro e estou aprofundando meus estudos em **desenvolvimento de software com Python**. Nos projetos da faculdade, também já atuei com infraestrutura e com UX/UI e prototipagem.
+Oi! Eu sou a Kezia 👋 Estudo Análise e Desenvolvimento de Sistemas na CESAR School e estágio de sistemas na Fundação Altino Ventura. Gosto de entender como os sistemas funcionam por dentro e estou aprofundando meus estudos em **desenvolvimento de software com Python**. Nos projetos da faculdade, também já atuei com infraestrutura e com UX/UI e prototipagem.
 
 ## ✨ Em foco agora
 

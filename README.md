@@ -1,11 +1,11 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=FFC1E3&height=200&section=header&text=Kezia%20Albuquerque&fontSize=44&fontColor=7A3E65&fontAlignY=38&desc=Nuvem%20%C2%B7%20Infraestrutura%20%C2%B7%20Desenvolvimento&descSize=18&descColor=7A3E65&descAlignY=60)
+![header](https://capsule-render.vercel.app/api?type=waving&color=FF4F9A&height=200&section=header&text=Kezia%20Albuquerque&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Nuvem%20%C2%B7%20Infraestrutura%20%C2%B7%20Desenvolvimento&descSize=18&descColor=FFFFFF&descAlignY=60)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=D6659B&center=true&vCenter=true&width=520&lines=Estudante+de+ADS+na+CESAR+School+%F0%9F%8E%80;Estagi%C3%A1ria+de+sistemas+na+%C3%A1rea+hospitalar+%F0%9F%8F%A5;Aprendendo+nuvem%2C+Docker+e+observabilidade+%E2%98%81%EF%B8%8F;Sempre+construindo+algo+novo+%E2%9C%A8)](https://github.com/keziaguiar12)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=E6247F&center=true&vCenter=true&width=520&lines=Estudante+de+ADS+na+CESAR+School+%F0%9F%8E%80;Estagi%C3%A1ria+de+sistemas+na+%C3%A1rea+hospitalar+%F0%9F%8F%A5;Aprendendo+nuvem%2C+Docker+e+observabilidade+%E2%98%81%EF%B8%8F;Sempre+construindo+algo+novo+%E2%9C%A8)](https://github.com/keziaguiar12)
 
-![CESAR School](https://img.shields.io/badge/CESAR_School-ADS-FFB6D9?style=for-the-badge&labelColor=C9B6FF)
-![Porto Digital](https://img.shields.io/badge/Porto_Digital-Resid%C3%AAncia_Tecnol%C3%B3gica-C9B6FF?style=for-the-badge&labelColor=FFB6D9)
+![CESAR School](https://img.shields.io/badge/CESAR_School-ADS-FF4F9A?style=for-the-badge&labelColor=9B5DE5)
+![Porto Digital](https://img.shields.io/badge/Porto_Digital-Resid%C3%AAncia_Tecnol%C3%B3gica-9B5DE5?style=for-the-badge&labelColor=FF4F9A)
 
 </div>
 
@@ -28,19 +28,21 @@ Oi! Eu sou a Kezia 👋 Estudo Análise e Desenvolvimento de Sistemas na CESAR S
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SQL-Oracle_%7C_PL%2FSQL-FFB6D9?style=flat-square&labelColor=C9B6FF" alt="SQL Oracle PL/SQL" />
-  <img src="https://img.shields.io/badge/AWS-SAM_%7C_Lambda-C9B6FF?style=flat-square&labelColor=FFB6D9" alt="AWS SAM Lambda" />
+  <img src="https://img.shields.io/badge/SQL-Oracle_%7C_PL%2FSQL-FF4F9A?style=flat-square&labelColor=9B5DE5" alt="SQL Oracle PL/SQL" />
+  <img src="https://img.shields.io/badge/AWS-SAM_%7C_Lambda-9B5DE5?style=flat-square&labelColor=FF4F9A" alt="AWS SAM Lambda" />
 </p>
 
 ## 🎀 Projetos (clique para abrir)
 
-<details>
-<summary><b>🩸 Código Vermelho</b> · logística de hemocomponentes (projeto em equipe)</summary>
+<details open>
+<summary><b>🩸 Código Vermelho</b> · logística de hemocomponentes (projeto em equipe) ⭐</summary>
 <br>
 
-Sistema web que gerencia e redistribui hemocomponentes entre hemocentros e hospitais.
+Plataforma web que gerencia o estoque de hemocomponentes e recomenda a redistribuição entre hemocentros e hospitais, priorizando bolsas com validade curta e a compatibilidade entre tipos sanguíneos. Desenvolvido em equipe de 7 pessoas, no 3º semestre de ADS na CESAR School.
 
-**Minha parte:** redes e infraestrutura de comunicação, com documentação da API REST, diagrama de arquitetura e observabilidade com Prometheus, Grafana, Loki e Tempo, em Docker Compose, em uma VM no Azure.
+**Stack do projeto:** React, Java 17 e Spring Boot, PostgreSQL, Docker Compose, GitHub Actions, com 166 testes automatizados.
+
+**Minha parte:** redes e infraestrutura de comunicação. Documentei a API REST (endpoints, métodos e parâmetros), desenhei a arquitetura e implementei a observabilidade com Prometheus, Grafana, Loki e Tempo, rodando em Docker Compose em uma VM no Azure, com dashboards de aplicação e de infraestrutura.
 
 🔗 [Ver repositório](https://github.com/Yasmink-godinho/codigo-vermelho)
 </details>
@@ -77,11 +79,11 @@ timeline
 ## 🌷 Meus números
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=keziaguiar12&background=FFF0F8&border=FFB6D9&ring=D6659B&fire=FF8FC7&currStreakNum=7A3E65&currStreakLabel=D6659B&sideNums=7A3E65&sideLabels=D6659B&dates=B08AA3" alt="Dias seguidos de commit" />
+  <img src="https://streak-stats.demolab.com?user=keziaguiar12&background=FFF0F8&border=FF4F9A&ring=FF4F9A&fire=FF2E88&currStreakNum=5B1A4A&currStreakLabel=E6247F&sideNums=5B1A4A&sideLabels=E6247F&dates=8A5A7A" alt="Dias seguidos de commit" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=keziaguiar12&layout=compact&title_color=D6659B&text_color=7A3E65&bg_color=FFF0F8&border_color=FFB6D9" alt="Linguagens mais usadas" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=keziaguiar12&layout=compact&title_color=E6247F&text_color=5B1A4A&bg_color=FFF0F8&border_color=FF4F9A" alt="Linguagens mais usadas" />
 </p>
 
 ## 💌 Vamos conversar?
@@ -90,18 +92,18 @@ Se quiser trocar uma ideia sobre tecnologia, projetos ou oportunidades, é só m
 
 <p align="center">
   <a href="https://www.linkedin.com/in/keziaalbuquerque-450522264">
-    <img src="https://img.shields.io/badge/LinkedIn-Kezia_Albuquerque-FFB6D9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=C9B6FF" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Kezia_Albuquerque-FF4F9A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=9B5DE5" alt="LinkedIn" />
   </a>
   <a href="mailto:albuquerquekeziaa@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Enviar_e--mail-C9B6FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=FFB6D9" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Gmail-Enviar_e--mail-9B5DE5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=FF4F9A" alt="Gmail" />
   </a>
   <a href="https://github.com/keziaguiar12">
-    <img src="https://img.shields.io/badge/GitHub-keziaguiar12-FFB6D9?style=for-the-badge&logo=github&logoColor=white&labelColor=C9B6FF" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-keziaguiar12-FF4F9A?style=for-the-badge&logo=github&logoColor=white&labelColor=9B5DE5" alt="GitHub" />
   </a>
 </p>
 
 <div align="center">
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=FFC1E3&height=100&section=footer)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=FF4F9A&height=100&section=footer)
 
 </div>

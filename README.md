@@ -62,4 +62,48 @@ Totem de autoatendimento com assistente de IA, pagamento simulado, painel da coz
 <summary><b>🚚 Guia de Transporte Serverless</b> · AWS SAM e mensageria (individual)</summary>
 <br>
 
-Função serverless em Python que gera o guia de transporte do Rota Vital, mais um fluxo de mensageria com ElasticMQ. Inclui análise de cold start,
+Função serverless em Python que gera o guia de transporte do Rota Vital, mais um fluxo de mensageria com ElasticMQ. Inclui análise de cold start, reaproveitamento de ambiente, timeout e custo estimado.
+
+🔗 [Ver repositório](https://github.com/keziaguiar12/guia-transporte-serverless)
+</details>
+
+## 🍃 Minha jornada
+
+```mermaid
+timeline
+    title Caminho até aqui
+    2025 : Início de ADS na CESAR School : KickOff do Porto Digital com o projeto Avance
+    2026 : Residência Tecnológica com a Capgemini e o projeto Saúde+ : Residência Tecnológica com a Avanade : Estágio em sistemas na área hospitalar
+```
+
+## 🌸 Meus números
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=keziaguiar12&background=F3FBEF&border=5DAA4D&ring=FF6FAE&fire=FF6FAE&currStreakNum=2F5D2A&currStreakLabel=E0508F&sideNums=2F5D2A&sideLabels=3E8E3A&dates=6B8F66" alt="Dias seguidos de commit" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=keziaguiar12&layout=compact&title_color=E0508F&text_color=2F5D2A&bg_color=F3FBEF&border_color=5DAA4D" alt="Linguagens mais usadas" />
+</p>
+
+## 💌 Vamos conversar?
+
+Se quiser trocar uma ideia sobre tecnologia, projetos ou oportunidades, é só me chamar 💕
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/keziaalbuquerque-450522264">
+    <img src="https://img.shields.io/badge/LinkedIn-Kezia_Albuquerque-FF6FAE?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=5DAA4D" alt="LinkedIn" />
+  </a>
+  <a href="mailto:albuquerquekeziaa@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Enviar_e--mail-5DAA4D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=FF6FAE" alt="Gmail" />
+  </a>
+  <a href="https://github.com/keziaguiar12">
+    <img src="https://img.shields.io/badge/GitHub-keziaguiar12-FF6FAE?style=for-the-badge&logo=github&logoColor=white&labelColor=5DAA4D" alt="GitHub" />
+  </a>
+</p>
+
+<div align="center">
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=5DAA4D&height=100&section=footer)
+
+</div>
